@@ -1,0 +1,56 @@
+# macOS and editors
+.DS_Store
+._*
+.idea/
+.vscode/
+.codex/
+
+# Xcode and Swift Package Manager
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+*.app/
+*.dmg
+*.pkg
+*.zip
+
+# Local configuration and signing
+.env
+.env.*
+!.env.example
+*.local.xcconfig
+Local.xcconfig
+Secrets.*
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# Local network data and diagnostics
+LocalData/
+ScanResults/
+Diagnostics/
+Screenshots/
+*.log
+*.pcap
+*.pcapng
+*.cap
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+*.store
+*.store-shm
+*.store-wal
+WirelessDiagnostics*.tar.gz
